@@ -1,4 +1,4 @@
-# 📊 Portafolio de Análisis de Datos — Rafael Ernesto Orellana Giménez
+# 📊 Analisis_Ventas_Globales — Rafael Ernesto Orellana Giménez
 
 Repositorio de proyectos de análisis de datos y visualización en Python: limpieza, modelado relacional, análisis exploratorio, visualización y recomendaciones de negocio.
 
