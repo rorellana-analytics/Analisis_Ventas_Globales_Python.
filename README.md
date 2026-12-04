@@ -27,6 +27,7 @@ Archivo: `Analisis_Ventas_Globales_Python.ipynb`. El nombre conserva «Globales�
 - Pruebas estadísticas con α = 0.05 (Kruskal-Wallis, Mann-Whitney, Pearson, Spearman, chi-cuadrado).
 
 **Resumen ejecutivo**
+
 Sobre 1,328 pedidos, los ingresos suman $1,702,129,408 y el beneficio $501,434,459 (margen 29.5%; ticket promedio $1,281,724).
 Recomendación: concentrar el esfuerzo por categoría, no por país. Priorizar Cosmetics, Office Supplies, Household, Baby Food (59.4% del beneficio) y revisar el precio o la permanencia de Personal Care, Beverages, Fruits (5.0%).
 
