@@ -53,7 +53,7 @@ Beneficio anual entre $53,387,995 y $87,884,066, sin tendencia clara; 2017 llega
 
 ## Visualizaciones
 
-Para ver el desarrollo del trabajo completo y los gráficos, abre [Ver el dashboard en Google Colab](https://colab.research.google.com/drive/1G6EeJQ4nEm3jKe3V5VHWfRaPCTXqF5gU?usp=sharing) en Google Colab. También puede abrir las imágenes en la carpeta "Images" adjunta en este repositorio.
+Para ver el desarrollo del trabajo completo y los gráficos, abre [Ver el notebook ejecutable en Google Colab](https://colab.research.google.com/drive/1G6EeJQ4nEm3jKe3V5VHWfRaPCTXqF5gU?usp=sharing) en Google Colab. También puede abrir las imágenes en la carpeta "Images" adjunta en este repositorio.
 
 **Hallazgos:**
 1. **La categoría decide el beneficio.** Cosmetics, Office Supplies, Household y Baby Food suman 59.4 %. Personal Care, Beverages y Fruits suman 5.0 %. No hay una regla 80/20. Beverages tiene margen de 33 %, pero su precio unitario es bajo.
