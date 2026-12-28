@@ -11,7 +11,7 @@ Repositorio de proyectos de análisis de datos y visualización en Python: limpi
 - **Entornos:** Google Colab, Jupyter Notebook, VS Code, Git / GitHub
 
 ## 🚀 Proyecto 1: Ventas en Europa y Asia (2010–2017)
-Archivo: `Analisis_Ventas_Globales_Python.ipynb`. El nombre conserva «Globales» por exigencia de la evaluación; el análisis **no es global**.
+Archivo: Analisis_Ventas_Globales_Python.ipynb. El nombre conserva la expresión «Globales» por exigencia de la evaluación; aquí alude al volumen general del ejercicio simulado, sin implicar alcance mundial ni una empresa real.
 
 **Pregunta:** ¿Qué categorías y países aportan más beneficio y dónde conviene concentrar esfuerzo?
 
