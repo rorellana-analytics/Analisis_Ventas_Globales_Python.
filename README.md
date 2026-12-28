@@ -78,6 +78,7 @@ Para ver el desarrollo del trabajo completo y los gráficos, abre [Ver el notebo
 ├── Images/ # Gráficos exportados
 ├── .gitignore # Archivos que Git ignora
 ├── Analisis_Ventas_Globales_Python.ipynb # Cuaderno principal
+├── Informe ejecutivo # Resumen del análisis
 ├── LICENSE # MIT (aplica al código, no a los datos)
 ├── README.md # Documentación
 └── requirements.txt # Dependencias
